@@ -54,6 +54,17 @@ if (isPaid(event)) {
 
 Webhooks are not yet signed — confirm with `getCheckout` before fulfilling.
 
+## Examples
+
+- [`examples/quickstart.mjs`](examples/quickstart.mjs) — create, fetch and verify from a script.
+- [`examples/shop.mjs`](examples/shop.mjs) — a small `node:http` web shop with a pay button,
+  success page, webhook handler and a `/verify` endpoint.
+
+```bash
+npm run build
+ALAD_API_KEY=lk_test_... PUBLIC_URL=https://your-tunnel.example node examples/shop.mjs
+```
+
 ## License
 
 MIT
