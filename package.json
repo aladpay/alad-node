@@ -23,7 +23,7 @@
   "homepage": "https://alad.et",
   "keywords": ["alad", "payments", "ethiopia", "checkout", "telebirr", "cbe"],
   "devDependencies": {
-    "typescript": "^5.6.0",
+    "typescript": "^7.0.2",
     "@types/node": "^22.0.0"
   }
 }
